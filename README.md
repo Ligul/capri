@@ -1,5 +1,7 @@
 # Capri - Training Repo
 
+[![Hugging Face](https://img.shields.io/badge/HuggingFace-Ligul%2Fcapri-yellow?logo=huggingface&logoColor=white)](https://huggingface.co/Ligul/capri)
+
 Training code for [Capri](https://huggingface.co/Ligul/capri), a compact image captioning model designed for high-throughput, plain-language descriptions.
 It supports two inference paths: direct image input or precomputed SigLIP2 pooled embeddings.
 
