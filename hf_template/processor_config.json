@@ -1,0 +1,9 @@
+{
+  "processor_class": "CapriProcessor",
+  "prompt_prefix": "<image> Caption:",
+  "image_token": "<image>",
+  "pooled_embedding_dim": 768,
+  "auto_map": {
+    "AutoProcessor": "processing_capri.CapriProcessor"
+  }
+}

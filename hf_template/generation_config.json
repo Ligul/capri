@@ -1,0 +1,5 @@
+{
+  "_from_model_config": false,
+  "do_sample": false,
+  "max_new_tokens": 32
+}
